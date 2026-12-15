@@ -28,6 +28,7 @@
 /config.h.in~
 /config.status
 /configure
+/configure~
 /dasdcat
 /dasdconv
 /dasdcopy
@@ -116,14 +117,14 @@
 /decNumber/decNumber.lo
 /decNumber/decPacked.lo
 
-# /html/
-/html/Makefile.in
-/html/Makefile
-/html/.DS_Store
+# /docs/
+/docs/Makefile.in
+/docs/Makefile
+/docs/.DS_Store
 
-# /html/images/
-/html/images/.DS_Store
-/html/images/Thumbs.db
+# /docs/images/
+/docs/images/.DS_Store
+/docs/images/Thumbs.db
 
 # /intl/
 /intl/Makefile
